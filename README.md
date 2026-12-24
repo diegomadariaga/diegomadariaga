@@ -2,7 +2,7 @@
 
 <h1 align="center">Hola, soy Diego Madariaga 👋 / Hi, I'm Diego</h1>
 <p align="center">
-  <strong>IT & Software Engineer</strong> | Polyglot Developer (TypeScript • Python • Go • Rust • Swift)
+  <strong>IT & Software Engineer</strong> | Multi-Language Developer (TypeScript • Python • Go • Rust • Swift)
 </p>
 <p align="center">
   AWS & Multi-Cloud Architecture • AI-Native & Agentic Workflows • Scalable & Observable Systems
@@ -14,14 +14,14 @@
 ---
 
 ## 🚀 Sobre mí
-- **Ingeniero TI / Software Engineer políglota** con +6 años diseñando, construyendo y escalando sistemas críticos en banca, bancaseguros, telecomunicaciones y logística, además de herramientas *open-source* y *local-first*.
+- **Ingeniero TI / Software Engineer** con +6 años diseñando, construyendo y escalando sistemas críticos en banca, bancaseguros, telecomunicaciones y logística, además de herramientas *open-source* y *local-first*.
 - **Desarrollo multi-lenguaje**: uso pragmático de **TypeScript, Python, Go, Rust y Swift** según el dominio — desde microservicios distribuidos, automatización y CLIs de alto rendimiento hasta aplicaciones nativas para **macOS (Apple Silicon)** y apps web modernas.
 - **Cloud & Plataforma (AWS Principal + Multi-Cloud)**: diseño y operación de arquitecturas sobre **AWS** como nube principal, integrando ecosistemas **multi-cloud** (Google Cloud, Azure, Cloudflare, Vercel), contenedores, Kubernetes, Serverless e Infraestructura como Código (Terraform).
 - **AI-Native & Agentic Engineering**: integración diaria de herramientas y agentes de IA (**Claude / Claude Code, GitHub Copilot, OpenAI / Codex y Google Antigravity**) mediante *Spec-Driven Development*, **MCP (Model Context Protocol)** y *skills* personalizados, respaldados por testing automatizado estricto.
 - **Resiliencia y Observabilidad**: enfoque en APIs limpias, arquitecturas *event-driven* / DDD, tolerancia a fallos (*timeouts, circuit breakers, idempotencia*) y observabilidad integral con **OpenTelemetry** (logs estructurados/canónicos, métricas y *distributed tracing*).
 
 ## 🌐 About Me
-- **Polyglot IT & Software Engineer** (6+ years) building resilient distributed systems, cloud architectures, web tools, and native desktop applications across banking, bancassurance, telco, and logistics.
+- **IT & Software Engineer** (6+ years) building resilient distributed systems, cloud architectures, web tools, and native desktop applications across banking, bancassurance, telco, and logistics.
 - **Multi-language mindset**: hands-on across **TypeScript, Python, Go, Rust, and Swift** — choosing the right runtime for low-latency backends, data & automation pipelines, systems tooling, or native **macOS (Apple Silicon)** apps.
 - **Cloud-Native & Multi-Cloud (AWS-First)**: architecting and operating workloads primarily on **AWS**, complemented by multi-cloud & edge platforms (GCP, Azure, Cloudflare, Vercel), Kubernetes, Serverless, and Terraform IaC.
 - **AI-Augmented & Agentic Workflows**: leveraging **Claude / Claude Code, GitHub Copilot, OpenAI / Codex, and Google Antigravity** with **MCP**, custom agent skills, spec-driven workflows, and rigorous automated quality gates.
@@ -33,6 +33,7 @@
 
 | Proyecto | Descripción | Stack | Acceso |
 |----------|-------------|-------|--------|
+| **[MacSpeak](https://github.com/diegomadariaga/macspeak)** | Utilidad nativa y ligera para la barra de menús en **macOS 26+ (Apple Silicon)** para Texto a Audio y dictado local híbrido. Combina **Gemini TTS** en streaming (`AVAudioEngine`), TTS neuronal local y dictado de 3 motores (**Apple `SpeechAnalyzer`**, **WhisperKit** sobre Neural Engine y **sherpa-onnx** + Silero VAD), con atajos globales, gestor de modelos y credenciales en Keychain. | `Swift 6` `SwiftUI` `AppKit` `Gemini TTS` `WhisperKit` `sherpa-onnx` | [Repositorio](https://github.com/diegomadariaga/macspeak) · [Release `.dmg`](https://github.com/diegomadariaga/macspeak/releases/latest) |
 | **[MacPulse](https://github.com/diegomadariaga/macpulse)** | Monitor de sistema nativo y ligero para la barra de menús en **macOS (Apple Silicon)**. Telemetría en tiempo real de red, CPU (P/E cores), GPU (`IOKit`), memoria y escáner de disco con muestreo inteligente de bajo consumo y cero dependencias externas. | `Swift 6` `SwiftUI` `AppKit` `IOKit` | [Repositorio](https://github.com/diegomadariaga/macpulse) · [Release `.dmg`](https://github.com/diegomadariaga/macpulse/releases/latest) |
 | **[ClipVault](https://github.com/diegomadariaga/ClipVault)** | Gestor de portapapeles *local-first* para la barra de menús de macOS. Búsqueda *full-text* instantánea con **SQLite (`WAL` + `FTS5`)**, OCR automático en imágenes (**Apple Vision**), compresión `LZFSE`, detección de secretos y favoritos/grupos sin dependencias externas. | `Swift 6` `SwiftUI` `SQLite FTS5` `Apple Vision` | [Repositorio](https://github.com/diegomadariaga/ClipVault) · [Release `.dmg`](https://github.com/diegomadariaga/ClipVault/releases/latest) |
 | **[MonoPDF](https://pdf-editor-nine-brown.vercel.app)** | Editor interactivo de PDFs **100% *client-side*** orientado a privacidad (sin subida de archivos a servidores). Unión y organización visual de páginas, edición de texto, dibujo/anotaciones, marcas de agua, historial *undo/redo* y persistencia re-editable en metadatos. | `TypeScript` `React 19` `Vite` `pdf-lib` `PDF.js` `Playwright` | [Live Demo](https://pdf-editor-nine-brown.vercel.app) |
